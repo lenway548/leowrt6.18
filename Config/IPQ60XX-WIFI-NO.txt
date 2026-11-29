@@ -2,7 +2,8 @@
 CONFIG_TARGET_qualcommax=y                             # 高通IPQ系列平台
 CONFIG_TARGET_qualcommax_ipq60xx=y                     # IPQ60xx子平台
 #设备列表
-CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_zn_m2=y # 仅编译兆能ZN M2
+CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_jdcloud_re-ss-01=y      # 编译京东云亚瑟
+CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_link_nn6000-v2=y        # 编译连我NN6000v2
 #WIFI驱动
 CONFIG_PACKAGE_kmod-ath=n                              # Atheros通用无线驱动
 CONFIG_PACKAGE_kmod-ath11k=n                           # ath11k WiFi6驱动
